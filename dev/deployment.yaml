@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: dev-container
-        image: us-west1-docker.pkg.dev/YOUR_PROJECT_ID/my-repository/sample-app:v1.0
+        image: us-west1-docker.pkg.dev/qwiklabs-gcp-03-0e17d87b62b3/my-repository/hello-cloudbuild-dev:v2.0
         ports:
         - containerPort: 8080
